@@ -37,9 +37,9 @@ describe("analyze + summarize", () => {
     ].sort((a, b) => String(a[0]).localeCompare(String(b[0]))));
   });
 
-  it("lists top IPs by request count with suspicious and error counts", () => {
-    expect(s.topIps[0]).toEqual({ ip: "192.0.2.1", requests: 2, suspicious: 0, errors: 0 });
-    expect(s.topIps[1]).toEqual({ ip: "203.0.113.9", requests: 2, suspicious: 2, errors: 2 });
+  it("lists top IPs by request count (ties: more suspicious first)", () => {
+    expect(s.topIps[0]).toEqual({ ip: "203.0.113.9", requests: 2, suspicious: 2, errors: 2 });
+    expect(s.topIps[1]).toEqual({ ip: "192.0.2.1", requests: 2, suspicious: 0, errors: 0 });
     expect(s.topIps).toHaveLength(3);
   });
 
