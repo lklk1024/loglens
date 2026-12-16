@@ -23,8 +23,11 @@ Do not add one without asking.
   - `summary.ts` — aggregates for the dashboard
   - `csv.ts`     — CSV export (with formula-injection guard)
   - `sample.ts`  — sample log used by the "Load sample" button
-- `src/app/` — UI only. Components call `src/lib`; no parsing logic in components.
-- `tests/` — Vitest unit tests, one file per module in `src/lib`.
+- `src/app/` — UI only (`LogLensApp.tsx`). Components call `src/lib`; no parsing logic in components.
+- `public/staticwebapp.config.json` — Azure Static Web Apps config (security headers).
+- `.github/workflows/` — CI (typecheck/test/build) and Azure deploy.
+- `tests/` — Vitest unit tests, one file per module in `src/lib`, plus
+  `app.test.tsx` (UI smoke test in jsdom: load sample, filter, XSS-safe rendering).
 
 ## Commands
 
