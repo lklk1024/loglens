@@ -7,9 +7,9 @@ export const metadata: Metadata = {
   referrer: "no-referrer",
 };
 
-// GitHub Pages cannot send custom HTTP headers, so the CSP is also set as a
-// <meta> tag. (frame-ancestors only works as a header; Azure SWA sends it via
-// public/staticwebapp.config.json.)
+// The full CSP (including frame-ancestors) is sent as a header by Azure SWA via
+// public/staticwebapp.config.json. This <meta> copy keeps the policy in place
+// when the static export is served by a host that cannot set headers.
 const CSP =
   "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; " +
   "img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'";
