@@ -25,7 +25,7 @@ Do not add one without asking.
   - `sample.ts`  — sample log used by the "Load sample" button
 - `src/app/` — UI only (`LogLensApp.tsx`). Components call `src/lib`; no parsing logic in components.
 - `public/staticwebapp.config.json` — Azure Static Web Apps config (security headers).
-- `.github/workflows/` — CI (typecheck/test/build) and Azure deploy.
+- `.github/workflows/` — CI (typecheck/test/build), GitHub Pages deploy (live) and Azure deploy.
 - `tests/` — Vitest unit tests, one file per module in `src/lib`, plus
   `app.test.tsx` (UI smoke test in jsdom: load sample, filter, XSS-safe rendering).
 
@@ -65,4 +65,4 @@ Run `npm run typecheck && npm test && npm run build` before saying a change is d
 
 - Server-side upload, storage, or any network call with log data
 - New runtime dependencies (the app currently depends only on next/react)
-- Changing the deploy target away from Azure Static Web Apps
+- Changing the deploy targets (GitHub Pages is live; Azure Static Web Apps is supported)

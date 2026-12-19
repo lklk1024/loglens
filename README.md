@@ -90,9 +90,13 @@ reviewable and correct. The same workflow is what I use on client projects.
 
 5. **CI as the final gate.** GitHub Actions runs the same checks on every push and pull request.
 
-## Deploy to Azure
+## Deploy
 
-The app is a static export, so Azure Static Web Apps (Free plan) is enough.
+The app is a static export, so any static host works.
+
+- **GitHub Pages** (live demo, no cloud subscription): pushed to `main` → `.github/workflows/github-pages.yml`.
+  See [`docs/DEPLOY_GITHUB_PAGES.md`](docs/DEPLOY_GITHUB_PAGES.md).
+- **Azure Static Web Apps** (Free plan, full security headers):
 See [`docs/DEPLOY_AZURE.md`](docs/DEPLOY_AZURE.md) for the step-by-step
 (Azure CLI + GitHub Actions, or a one-off deploy from your machine).
 
