@@ -5,6 +5,8 @@ Paste or drop a log file and LogLens shows who is hitting your site, which
 requests look like attacks, and lets you filter and export them as CSV.
 Nothing is uploaded: there is no backend.
 
+**Live demo:** https://icy-beach-0e427a100.6.azurestaticapps.net/ (Azure Static Web Apps) — click "Load sample".
+
 > 日本語 / 中文の説明は下にあります。 · 中文说明见下方。
 
 <!-- Screenshot slot: run `npm run dev`, click "Load sample", save as docs/screenshot.png, then uncomment:
@@ -115,6 +117,7 @@ MIT
 CSV で出力できます。ログはブラウザの外に送信されません（バックエンドなし）。
 
 - 技術: Next.js 16 / React 19 / TypeScript / Vitest / GitHub Actions / Azure Static Web Apps
+- デモ: https://icy-beach-0e427a100.6.azurestaticapps.net/
 - 起動: `npm ci && npm run dev` → 「Load sample」をクリック
 - 開発の進め方: `CLAUDE.md`（Claude Code 用のプロジェクト文脈）を最初に書き、テストを先に書いてから実装し、
   型チェック・テスト・ビルドとレビュー観点の確認を通してから完了としています。コミット履歴で順番を確認できます。
@@ -127,6 +130,7 @@ CSV で出力できます。ログはブラウザの外に送信されません�
 以及单个 IP 的 4xx 突增；可按规则或 IP 筛选并导出 CSV。日志不会离开浏览器（没有后端）。
 
 - 技术：Next.js 16 / React 19 / TypeScript / Vitest / GitHub Actions / Azure Static Web Apps
+- 在线演示：https://icy-beach-0e427a100.6.azurestaticapps.net/
 - 运行：`npm ci && npm run dev`，然后点「Load sample」
 - 开发流程：先写 `CLAUDE.md`（给 Claude Code 的项目上下文），先写测试再实现，
   每次改动都跑类型检查、测试、构建并按清单审查后才算完成。提交历史里能看到这个顺序。
